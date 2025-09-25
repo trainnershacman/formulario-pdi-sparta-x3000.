@@ -1,0 +1,2057 @@
+
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<title>Formulario PDI SPARTA MOTORS X3000</title>
+<style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1 { color: #004080; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 30px; }
+        th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+        textarea { width: 100%; height: 60px; }
+        input[type="file"] { width: 100%; }
+        .submit-btn { padding: 10px 20px; background-color: #004080; color: white; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+<h1>Formulario de Inspección PDI SPARTA MOTORS X3000</h1>
+<form>
+<fieldset style="border: 2px solid #ccc; padding: 15px; margin-bottom: 20px;">
+<legend><strong>Datos Generales de la Unidad</strong></legend>
+<label>Fecha de inspección: <input name="fecha_inspeccion" required="" type="date"/></label><br/><br/>
+<label>Número de VIN: <input name="vin" required="" type="text"/></label><br/><br/>
+<label>Lugar de recepción: <input name="lugar_recepcion" required="" type="text"/></label><br/><br/>
+<label>Nombre de quien entrega: <input name="nombre_entrega" required="" type="text"/></label><br/><br/>
+<label>Nombre de quien recibe: <input name="nombre_recibe" required="" type="text"/></label><br/><br/>
+<label>Kilometraje: <input name="kilometraje" required="" type="number"/></label><br/><br/>
+<label>Estado de la unidad:
+    <select name="estado_unidad" required="">
+<option value="nueva">Nueva</option>
+<option value="usada">Usada</option>
+</select>
+</label><br/><br/>
+<label>Fotografía Vista Frontal: <input accept="image/*" capture="environment" name="foto_frontal" type="file"/></label><br/><br/>
+<label>Fotografía Vista Trasera: <input accept="image/*" capture="environment" name="foto_trasera" type="file"/></label><br/><br/>
+<label>Fotografía Lado Izquierdo: <input accept="image/*" capture="environment" name="foto_izquierdo" type="file"/></label><br/><br/>
+<label>Fotografía Lado Derecho: <input accept="image/*" capture="environment" name="foto_derecho" type="file"/></label><br/><br/>
+<label>INE de quien entrega: <input accept="image/*" capture="environment" name="ine_entrega" type="file"/></label><br/><br/>
+<label>INE de quien recibe: <input accept="image/*" capture="environment" name="ine_recibe" type="file"/></label><br/>
+</fieldset>
+
+<table>
+<tr>
+<th>#</th>
+<th>Descripción</th>
+<th>Bien</th>
+<th>Mal</th>
+<th>Observaciones</th>
+<th>Fotografía</th>
+</tr>
+<tr>
+<td>2</td>
+<td>Fijación de chapa puerta derecha</td>
+<td><input name="item_2" type="radio" value="Bien"/></td>
+<td><input name="item_2" type="radio" value="Mal"/></td>
+<td><textarea name="obs_2"></textarea></td>
+<td><input name="foto_2" type="file"/></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Apertura de puerta derecha, revisión de daños en puerta</td>
+<td><input name="item_3" type="radio" value="Bien"/></td>
+<td><input name="item_3" type="radio" value="Mal"/></td>
+<td><textarea name="obs_3"></textarea></td>
+<td><input name="foto_3" type="file"/></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Daños en parte interna de puerta derecha</td>
+<td><input name="item_4" type="radio" value="Bien"/></td>
+<td><input name="item_4" type="radio" value="Mal"/></td>
+<td><textarea name="obs_4"></textarea></td>
+<td><input name="foto_4" type="file"/></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Verificación del número de VIN en marco de la puerta</td>
+<td><input name="item_5" type="radio" value="Bien"/></td>
+<td><input name="item_5" type="radio" value="Mal"/></td>
+<td><textarea name="obs_5"></textarea></td>
+<td><input name="foto_5" type="file"/></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Fijacion y estado del escalon derecho</td>
+<td><input name="item_6" type="radio" value="Bien"/></td>
+<td><input name="item_6" type="radio" value="Mal"/></td>
+<td><textarea name="obs_6"></textarea></td>
+<td><input name="foto_6" type="file"/></td>
+</tr>
+<tr>
+<td>7</td>
+<td>Fijación de espejo lateral derecho y revisar daños</td>
+<td><input name="item_7" type="radio" value="Bien"/></td>
+<td><input name="item_7" type="radio" value="Mal"/></td>
+<td><textarea name="obs_7"></textarea></td>
+<td><input name="foto_7" type="file"/></td>
+</tr>
+<tr>
+<td>8</td>
+<td>Fijación de espejo superior derecho y revisar daños</td>
+<td><input name="item_8" type="radio" value="Bien"/></td>
+<td><input name="item_8" type="radio" value="Mal"/></td>
+<td><textarea name="obs_8"></textarea></td>
+<td><input name="foto_8" type="file"/></td>
+</tr>
+<tr>
+<td>9</td>
+<td>Revisión  de luz direccional derecha</td>
+<td><input name="item_9" type="radio" value="Bien"/></td>
+<td><input name="item_9" type="radio" value="Mal"/></td>
+<td><textarea name="obs_9"></textarea></td>
+<td><input name="foto_9" type="file"/></td>
+</tr>
+<tr>
+<td>10</td>
+<td>Fijación de lodera lado derecho</td>
+<td><input name="item_10" type="radio" value="Bien"/></td>
+<td><input name="item_10" type="radio" value="Mal"/></td>
+<td><textarea name="obs_10"></textarea></td>
+<td><input name="foto_10" type="file"/></td>
+</tr>
+<tr>
+<td>11</td>
+<td>Fijación y estado de aleron costado derecho</td>
+<td><input name="item_11" type="radio" value="Bien"/></td>
+<td><input name="item_11" type="radio" value="Mal"/></td>
+<td><textarea name="obs_11"></textarea></td>
+<td><input name="foto_11" type="file"/></td>
+</tr>
+<tr>
+<td>12</td>
+<td>Fijación del faro derecho y revisar daños</td>
+<td><input name="item_12" type="radio" value="Bien"/></td>
+<td><input name="item_12" type="radio" value="Mal"/></td>
+<td><textarea name="obs_12"></textarea></td>
+<td><input name="foto_12" type="file"/></td>
+</tr>
+<tr>
+<td>13</td>
+<td>Fijación de brazos, plumas y rociadores de limpiaparabrisas</td>
+<td><input name="item_13" type="radio" value="Bien"/></td>
+<td><input name="item_13" type="radio" value="Mal"/></td>
+<td><textarea name="obs_13"></textarea></td>
+<td><input name="foto_13" type="file"/></td>
+</tr>
+<tr>
+<td>14</td>
+<td>Daños en Parabrisas</td>
+<td><input name="item_14" type="radio" value="Bien"/></td>
+<td><input name="item_14" type="radio" value="Mal"/></td>
+<td><textarea name="obs_14"></textarea></td>
+<td><input name="foto_14" type="file"/></td>
+</tr>
+<tr>
+<td>15</td>
+<td>Fijación de tapa Frontal</td>
+<td><input name="item_15" type="radio" value="Bien"/></td>
+<td><input name="item_15" type="radio" value="Mal"/></td>
+<td><textarea name="obs_15"></textarea></td>
+<td><input name="foto_15" type="file"/></td>
+</tr>
+<tr>
+<td>16</td>
+<td>Daños en logotipos, marca y modelo del camión.</td>
+<td><input name="item_16" type="radio" value="Bien"/></td>
+<td><input name="item_16" type="radio" value="Mal"/></td>
+<td><textarea name="obs_16"></textarea></td>
+<td><input name="foto_16" type="file"/></td>
+</tr>
+<tr>
+<td>17</td>
+<td>Fijación de defensa delantera</td>
+<td><input name="item_17" type="radio" value="Bien"/></td>
+<td><input name="item_17" type="radio" value="Mal"/></td>
+<td><textarea name="obs_17"></textarea></td>
+<td><input name="foto_17" type="file"/></td>
+</tr>
+<tr>
+<td>18</td>
+<td>Fijación y condición del faro delantero izquierdo</td>
+<td><input name="item_18" type="radio" value="Bien"/></td>
+<td><input name="item_18" type="radio" value="Mal"/></td>
+<td><textarea name="obs_18"></textarea></td>
+<td><input name="foto_18" type="file"/></td>
+</tr>
+<tr>
+<td>19</td>
+<td>Funcionamiento de llave en puerta izquierda</td>
+<td><input name="item_19" type="radio" value="Bien"/></td>
+<td><input name="item_19" type="radio" value="Mal"/></td>
+<td><textarea name="obs_19"></textarea></td>
+<td><input name="foto_19" type="file"/></td>
+</tr>
+<tr>
+<td>20</td>
+<td>Fijación de chapa puerta izquierda</td>
+<td><input name="item_20" type="radio" value="Bien"/></td>
+<td><input name="item_20" type="radio" value="Mal"/></td>
+<td><textarea name="obs_20"></textarea></td>
+<td><input name="foto_20" type="file"/></td>
+</tr>
+<tr>
+<td>21</td>
+<td>Apertura de puerta izquierda, revisión de daños en puerta</td>
+<td><input name="item_21" type="radio" value="Bien"/></td>
+<td><input name="item_21" type="radio" value="Mal"/></td>
+<td><textarea name="obs_21"></textarea></td>
+<td><input name="foto_21" type="file"/></td>
+</tr>
+<tr>
+<td>22</td>
+<td>Fijación de espejo lateral izquierdo y revisar daños</td>
+<td><input name="item_22" type="radio" value="Bien"/></td>
+<td><input name="item_22" type="radio" value="Mal"/></td>
+<td><textarea name="obs_22"></textarea></td>
+<td><input name="foto_22" type="file"/></td>
+</tr>
+<tr>
+<td>23</td>
+<td>Revisión  de luz direccional izquierda</td>
+<td><input name="item_23" type="radio" value="Bien"/></td>
+<td><input name="item_23" type="radio" value="Mal"/></td>
+<td><textarea name="obs_23"></textarea></td>
+<td><input name="foto_23" type="file"/></td>
+</tr>
+<tr>
+<td>24</td>
+<td>Apertura de tapa frontal</td>
+<td><input name="item_24" type="radio" value="Bien"/></td>
+<td><input name="item_24" type="radio" value="Mal"/></td>
+<td><textarea name="obs_24"></textarea></td>
+<td><input name="foto_24" type="file"/></td>
+</tr>
+<tr>
+<td>25</td>
+<td>Revisar el nivel de aceite del motor</td>
+<td><input name="item_25" type="radio" value="Bien"/></td>
+<td><input name="item_25" type="radio" value="Mal"/></td>
+<td><textarea name="obs_25"></textarea></td>
+<td><input name="foto_25" type="file"/></td>
+</tr>
+<tr>
+<td>26</td>
+<td>Nivel del líquido refrigerante del motor</td>
+<td><input name="item_26" type="radio" value="Bien"/></td>
+<td><input name="item_26" type="radio" value="Mal"/></td>
+<td><textarea name="obs_26"></textarea></td>
+<td><input name="foto_26" type="file"/></td>
+</tr>
+<tr>
+<td>27</td>
+<td>Nivel del líquido del embrague</td>
+<td><input name="item_27" type="radio" value="Bien"/></td>
+<td><input name="item_27" type="radio" value="Mal"/></td>
+<td><textarea name="obs_27"></textarea></td>
+<td><input name="foto_27" type="file"/></td>
+</tr>
+<tr>
+<td>28</td>
+<td>Fijación y estado del filtro de cabina</td>
+<td><input name="item_28" type="radio" value="Bien"/></td>
+<td><input name="item_28" type="radio" value="Mal"/></td>
+<td><textarea name="obs_28"></textarea></td>
+<td><input name="foto_28" type="file"/></td>
+</tr>
+<tr>
+<td>29</td>
+<td>Fijación del motor y articulación del limpiaparabrisas</td>
+<td><input name="item_29" type="radio" value="Bien"/></td>
+<td><input name="item_29" type="radio" value="Mal"/></td>
+<td><textarea name="obs_29"></textarea></td>
+<td><input name="foto_29" type="file"/></td>
+</tr>
+<tr>
+<td>30</td>
+<td>Fijación de mangueras de calefacción y tubería del A/A</td>
+<td><input name="item_30" type="radio" value="Bien"/></td>
+<td><input name="item_30" type="radio" value="Mal"/></td>
+<td><textarea name="obs_30"></textarea></td>
+<td><input name="foto_30" type="file"/></td>
+</tr>
+<tr>
+<td>31</td>
+<td>Revisión y fijación de caja de arnés del sistema eléctrico</td>
+<td><input name="item_31" type="radio" value="Bien"/></td>
+<td><input name="item_31" type="radio" value="Mal"/></td>
+<td><textarea name="obs_31"></textarea></td>
+<td><input name="foto_31" type="file"/></td>
+</tr>
+<tr>
+<td>32</td>
+<td>Fijación del deposito y motor del lavaparabrisas</td>
+<td><input name="item_32" type="radio" value="Bien"/></td>
+<td><input name="item_32" type="radio" value="Mal"/></td>
+<td><textarea name="obs_32"></textarea></td>
+<td><input name="foto_32" type="file"/></td>
+</tr>
+<tr>
+<td>33</td>
+<td>Nivel del liquido del lavaparabrisas</td>
+<td><input name="item_33" type="radio" value="Bien"/></td>
+<td><input name="item_33" type="radio" value="Mal"/></td>
+<td><textarea name="obs_33"></textarea></td>
+<td><input name="foto_33" type="file"/></td>
+</tr>
+<tr>
+<td>34</td>
+<td>Fijación y daños en válvula del pedal del freno</td>
+<td><input name="item_34" type="radio" value="Bien"/></td>
+<td><input name="item_34" type="radio" value="Mal"/></td>
+<td><textarea name="obs_34"></textarea></td>
+<td><input name="foto_34" type="file"/></td>
+</tr>
+<tr>
+<td>35</td>
+<td>Fijación del seguro de anclaje de tapa frontal</td>
+<td><input name="item_35" type="radio" value="Bien"/></td>
+<td><input name="item_35" type="radio" value="Mal"/></td>
+<td><textarea name="obs_35"></textarea></td>
+<td><input name="foto_35" type="file"/></td>
+</tr>
+<tr>
+<td>36</td>
+<td>Fijación y condición de la válvula niveladora de cabina</td>
+<td><input name="item_36" type="radio" value="Bien"/></td>
+<td><input name="item_36" type="radio" value="Mal"/></td>
+<td><textarea name="obs_36"></textarea></td>
+<td><input name="foto_36" type="file"/></td>
+</tr>
+<tr>
+<td>37</td>
+<td>Verificación de placa de datos de la unidad</td>
+<td><input name="item_37" type="radio" value="Bien"/></td>
+<td><input name="item_37" type="radio" value="Mal"/></td>
+<td><textarea name="obs_37"></textarea></td>
+<td><input name="foto_37" type="file"/></td>
+</tr>
+<tr>
+<td>38</td>
+<td>Fijación del claxón</td>
+<td><input name="item_38" type="radio" value="Bien"/></td>
+<td><input name="item_38" type="radio" value="Mal"/></td>
+<td><textarea name="obs_38"></textarea></td>
+<td><input name="foto_38" type="file"/></td>
+</tr>
+<tr>
+<td>39</td>
+<td>conección y limpieza del sensor de velocidad</td>
+<td><input name="item_39" type="radio" value="Bien"/></td>
+<td><input name="item_39" type="radio" value="Mal"/></td>
+<td><textarea name="obs_39"></textarea></td>
+<td><input name="foto_39" type="file"/></td>
+</tr>
+<tr>
+<td>40</td>
+<td>Fijación y apriete de Soportes de Cabina</td>
+<td><input name="item_40" type="radio" value="Bien"/></td>
+<td><input name="item_40" type="radio" value="Mal"/></td>
+<td><textarea name="obs_40"></textarea></td>
+<td><input name="foto_40" type="file"/></td>
+</tr>
+<tr>
+<td>41</td>
+<td>Conexión adecuada de sistema neumático</td>
+<td><input name="item_41" type="radio" value="Bien"/></td>
+<td><input name="item_41" type="radio" value="Mal"/></td>
+<td><textarea name="obs_41"></textarea></td>
+<td><input name="foto_41" type="file"/></td>
+</tr>
+<tr>
+<td>42</td>
+<td>Fijación y condición de amortiguadores de la tapa frontal</td>
+<td><input name="item_42" type="radio" value="Bien"/></td>
+<td><input name="item_42" type="radio" value="Mal"/></td>
+<td><textarea name="obs_42"></textarea></td>
+<td><input name="foto_42" type="file"/></td>
+</tr>
+<tr>
+<td>Número</td>
+<td>Descripción del Trabajo</td>
+<td><input name="item_Número" type="radio" value="Bien"/></td>
+<td><input name="item_Número" type="radio" value="Mal"/></td>
+<td><textarea name="obs_Número"></textarea></td>
+<td><input name="foto_Número" type="file"/></td>
+</tr>
+<tr>
+<td>43</td>
+<td>Funcionamiento del mecanismo de levante de la cabina</td>
+<td><input name="item_43" type="radio" value="Bien"/></td>
+<td><input name="item_43" type="radio" value="Mal"/></td>
+<td><textarea name="obs_43"></textarea></td>
+<td><input name="foto_43" type="file"/></td>
+</tr>
+<tr>
+<td>44</td>
+<td>Nivel del aceite de la caja de dirección</td>
+<td><input name="item_44" type="radio" value="Bien"/></td>
+<td><input name="item_44" type="radio" value="Mal"/></td>
+<td><textarea name="obs_44"></textarea></td>
+<td><input name="foto_44" type="file"/></td>
+</tr>
+<tr>
+<td>45</td>
+<td>Fijación del arnés sobre el motor</td>
+<td><input name="item_45" type="radio" value="Bien"/></td>
+<td><input name="item_45" type="radio" value="Mal"/></td>
+<td><textarea name="obs_45"></textarea></td>
+<td><input name="foto_45" type="file"/></td>
+</tr>
+<tr>
+<td>46</td>
+<td>Fijación del ECM del motor y fijación del arnes</td>
+<td><input name="item_46" type="radio" value="Bien"/></td>
+<td><input name="item_46" type="radio" value="Mal"/></td>
+<td><textarea name="obs_46"></textarea></td>
+<td><input name="foto_46" type="file"/></td>
+</tr>
+<tr>
+<td>47</td>
+<td>Revisión de apriete abrazaderas del postenfriador</td>
+<td><input name="item_47" type="radio" value="Bien"/></td>
+<td><input name="item_47" type="radio" value="Mal"/></td>
+<td><textarea name="obs_47"></textarea></td>
+<td><input name="foto_47" type="file"/></td>
+</tr>
+<tr>
+<td>48</td>
+<td>Revisión de apriete soportes del motor</td>
+<td><input name="item_48" type="radio" value="Bien"/></td>
+<td><input name="item_48" type="radio" value="Mal"/></td>
+<td><textarea name="obs_48"></textarea></td>
+<td><input name="foto_48" type="file"/></td>
+</tr>
+<tr>
+<td>49</td>
+<td>Fijación del deposito del refrigerante del motor</td>
+<td><input name="item_49" type="radio" value="Bien"/></td>
+<td><input name="item_49" type="radio" value="Mal"/></td>
+<td><textarea name="obs_49"></textarea></td>
+<td><input name="foto_49" type="file"/></td>
+</tr>
+<tr>
+<td>50</td>
+<td>Fijación del radiador y postenfriador</td>
+<td><input name="item_50" type="radio" value="Bien"/></td>
+<td><input name="item_50" type="radio" value="Mal"/></td>
+<td><textarea name="obs_50"></textarea></td>
+<td><input name="foto_50" type="file"/></td>
+</tr>
+<tr>
+<td>51</td>
+<td>Fijación de la tolva del radiador</td>
+<td><input name="item_51" type="radio" value="Bien"/></td>
+<td><input name="item_51" type="radio" value="Mal"/></td>
+<td><textarea name="obs_51"></textarea></td>
+<td><input name="foto_51" type="file"/></td>
+</tr>
+<tr>
+<td>52</td>
+<td>Fijación y condición de barra de caja de cambios</td>
+<td><input name="item_52" type="radio" value="Bien"/></td>
+<td><input name="item_52" type="radio" value="Mal"/></td>
+<td><textarea name="obs_52"></textarea></td>
+<td><input name="foto_52" type="file"/></td>
+</tr>
+<tr>
+<td>53</td>
+<td>Apriete de tornillos de la caja de dirección.</td>
+<td><input name="item_53" type="radio" value="Bien"/></td>
+<td><input name="item_53" type="radio" value="Mal"/></td>
+<td><textarea name="obs_53"></textarea></td>
+<td><input name="foto_53" type="file"/></td>
+</tr>
+<tr>
+<td>54</td>
+<td>Fijación de brazo pitman y brazo viajero</td>
+<td><input name="item_54" type="radio" value="Bien"/></td>
+<td><input name="item_54" type="radio" value="Mal"/></td>
+<td><textarea name="obs_54"></textarea></td>
+<td><input name="foto_54" type="file"/></td>
+</tr>
+<tr>
+<td>55</td>
+<td>Fijación del amortiguador delantero izquierdo</td>
+<td><input name="item_55" type="radio" value="Bien"/></td>
+<td><input name="item_55" type="radio" value="Mal"/></td>
+<td><textarea name="obs_55"></textarea></td>
+<td><input name="foto_55" type="file"/></td>
+</tr>
+<tr>
+<td>56</td>
+<td>Fijación de perchas, columpios delanteros izquierdos</td>
+<td><input name="item_56" type="radio" value="Bien"/></td>
+<td><input name="item_56" type="radio" value="Mal"/></td>
+<td><textarea name="obs_56"></textarea></td>
+<td><input name="foto_56" type="file"/></td>
+</tr>
+<tr>
+<td>57</td>
+<td>Fijación de mangueras y cámara de freno</td>
+<td><input name="item_57" type="radio" value="Bien"/></td>
+<td><input name="item_57" type="radio" value="Mal"/></td>
+<td><textarea name="obs_57"></textarea></td>
+<td><input name="foto_57" type="file"/></td>
+</tr>
+<tr>
+<td>58</td>
+<td>Fijación y daños de cables del ABS</td>
+<td><input name="item_58" type="radio" value="Bien"/></td>
+<td><input name="item_58" type="radio" value="Mal"/></td>
+<td><textarea name="obs_58"></textarea></td>
+<td><input name="foto_58" type="file"/></td>
+</tr>
+<tr>
+<td>59</td>
+<td>Fijación del soporte de la cabina lado izquierdo</td>
+<td><input name="item_59" type="radio" value="Bien"/></td>
+<td><input name="item_59" type="radio" value="Mal"/></td>
+<td><textarea name="obs_59"></textarea></td>
+<td><input name="foto_59" type="file"/></td>
+</tr>
+<tr>
+<td>60</td>
+<td>Fijación y condición de valvula de nivel de cabina</td>
+<td><input name="item_60" type="radio" value="Bien"/></td>
+<td><input name="item_60" type="radio" value="Mal"/></td>
+<td><textarea name="obs_60"></textarea></td>
+<td><input name="foto_60" type="file"/></td>
+</tr>
+<tr>
+<td>Número</td>
+<td>Descripción del Trabajo</td>
+<td><input name="item_Número" type="radio" value="Bien"/></td>
+<td><input name="item_Número" type="radio" value="Mal"/></td>
+<td><textarea name="obs_Número"></textarea></td>
+<td><input name="foto_Número" type="file"/></td>
+</tr>
+<tr>
+<td>61</td>
+<td>Apriete de tuercas en ruedas delanteras izquierdas</td>
+<td><input name="item_61" type="radio" value="Bien"/></td>
+<td><input name="item_61" type="radio" value="Mal"/></td>
+<td><textarea name="obs_61"></textarea></td>
+<td><input name="foto_61" type="file"/></td>
+</tr>
+<tr>
+<td>62</td>
+<td>Condición de rin y tapón de rueda delantera izquierda</td>
+<td><input name="item_62" type="radio" value="Bien"/></td>
+<td><input name="item_62" type="radio" value="Mal"/></td>
+<td><textarea name="obs_62"></textarea></td>
+<td><input name="foto_62" type="file"/></td>
+</tr>
+<tr>
+<td>63</td>
+<td>Presión del neumático delantero izquierdo</td>
+<td><input name="item_63" type="radio" value="Bien"/></td>
+<td><input name="item_63" type="radio" value="Mal"/></td>
+<td><textarea name="obs_63"></textarea></td>
+<td><input name="foto_63" type="file"/></td>
+</tr>
+<tr>
+<td>64</td>
+<td>Fijación de lodera delantera izquierda</td>
+<td><input name="item_64" type="radio" value="Bien"/></td>
+<td><input name="item_64" type="radio" value="Mal"/></td>
+<td><textarea name="obs_64"></textarea></td>
+<td><input name="foto_64" type="file"/></td>
+</tr>
+<tr>
+<td>65</td>
+<td>Fijación del sistema SCR (Silenciador)</td>
+<td><input name="item_65" type="radio" value="Bien"/></td>
+<td><input name="item_65" type="radio" value="Mal"/></td>
+<td><textarea name="obs_65"></textarea></td>
+<td><input name="foto_65" type="file"/></td>
+</tr>
+<tr>
+<td>66</td>
+<td>Verificación de sensores del SCR </td>
+<td><input name="item_66" type="radio" value="Bien"/></td>
+<td><input name="item_66" type="radio" value="Mal"/></td>
+<td><textarea name="obs_66"></textarea></td>
+<td><input name="foto_66" type="file"/></td>
+</tr>
+<tr>
+<td>67</td>
+<td>Fijación de y condición de tapa de baterías</td>
+<td><input name="item_67" type="radio" value="Bien"/></td>
+<td><input name="item_67" type="radio" value="Mal"/></td>
+<td><textarea name="obs_67"></textarea></td>
+<td><input name="foto_67" type="file"/></td>
+</tr>
+<tr>
+<td>68</td>
+<td>Revisión de condición de baterías con Midtronics</td>
+<td><input name="item_68" type="radio" value="Bien"/></td>
+<td><input name="item_68" type="radio" value="Mal"/></td>
+<td><textarea name="obs_68"></textarea></td>
+<td><input name="foto_68" type="file"/></td>
+</tr>
+<tr>
+<td>69</td>
+<td>Fijación de cables y terminales de batería </td>
+<td><input name="item_69" type="radio" value="Bien"/></td>
+<td><input name="item_69" type="radio" value="Mal"/></td>
+<td><textarea name="obs_69"></textarea></td>
+<td><input name="foto_69" type="file"/></td>
+</tr>
+<tr>
+<td>70</td>
+<td>Fijación y condicion de tanques de aire</td>
+<td><input name="item_70" type="radio" value="Bien"/></td>
+<td><input name="item_70" type="radio" value="Mal"/></td>
+<td><textarea name="obs_70"></textarea></td>
+<td><input name="foto_70" type="file"/></td>
+</tr>
+<tr>
+<td>71</td>
+<td>Purgar tanques de aire</td>
+<td><input name="item_71" type="radio" value="Bien"/></td>
+<td><input name="item_71" type="radio" value="Mal"/></td>
+<td><textarea name="obs_71"></textarea></td>
+<td><input name="foto_71" type="file"/></td>
+</tr>
+<tr>
+<td>72</td>
+<td>Fijación del filtro de combustible y sensor de agua</td>
+<td><input name="item_72" type="radio" value="Bien"/></td>
+<td><input name="item_72" type="radio" value="Mal"/></td>
+<td><textarea name="obs_72"></textarea></td>
+<td><input name="foto_72" type="file"/></td>
+</tr>
+<tr>
+<td>73</td>
+<td>Fijación de mangueras de combustible</td>
+<td><input name="item_73" type="radio" value="Bien"/></td>
+<td><input name="item_73" type="radio" value="Mal"/></td>
+<td><textarea name="obs_73"></textarea></td>
+<td><input name="foto_73" type="file"/></td>
+</tr>
+<tr>
+<td>74</td>
+<td>Fijación del tanque de combustible, tapón y arnés</td>
+<td><input name="item_74" type="radio" value="Bien"/></td>
+<td><input name="item_74" type="radio" value="Mal"/></td>
+<td><textarea name="obs_74"></textarea></td>
+<td><input name="foto_74" type="file"/></td>
+</tr>
+<tr>
+<td>75</td>
+<td>Funcionamiento de llaves del tapón de combustible</td>
+<td><input name="item_75" type="radio" value="Bien"/></td>
+<td><input name="item_75" type="radio" value="Mal"/></td>
+<td><textarea name="obs_75"></textarea></td>
+<td><input name="foto_75" type="file"/></td>
+</tr>
+<tr>
+<td>76</td>
+<td>Nivel de combustible tanque lado izquierdo</td>
+<td><input name="item_76" type="radio" value="Bien"/></td>
+<td><input name="item_76" type="radio" value="Mal"/></td>
+<td><textarea name="obs_76"></textarea></td>
+<td><input name="foto_76" type="file"/></td>
+</tr>
+<tr>
+<td>77</td>
+<td>Revisión de buen estado de bolsas de suspensión lado izquierdo</td>
+<td><input name="item_77" type="radio" value="Bien"/></td>
+<td><input name="item_77" type="radio" value="Mal"/></td>
+<td><textarea name="obs_77"></textarea></td>
+<td><input name="foto_77" type="file"/></td>
+</tr>
+<tr>
+<td>78</td>
+<td>Revisión y apriete de tornillos de chasis lado izquierdo</td>
+<td><input name="item_78" type="radio" value="Bien"/></td>
+<td><input name="item_78" type="radio" value="Mal"/></td>
+<td><textarea name="obs_78"></textarea></td>
+<td><input name="foto_78" type="file"/></td>
+</tr>
+<tr>
+<td>79</td>
+<td>Fijación y apriete de tornillas de quinta</td>
+<td><input name="item_79" type="radio" value="Bien"/></td>
+<td><input name="item_79" type="radio" value="Mal"/></td>
+<td><textarea name="obs_79"></textarea></td>
+<td><input name="foto_79" type="file"/></td>
+</tr>
+<tr>
+<td>80</td>
+<td>Fijación y condición de tirantes lado izquierdo</td>
+<td><input name="item_80" type="radio" value="Bien"/></td>
+<td><input name="item_80" type="radio" value="Mal"/></td>
+<td><textarea name="obs_80"></textarea></td>
+<td><input name="foto_80" type="file"/></td>
+</tr>
+<tr>
+<td>81</td>
+<td>Fijación de bolsas de suspensión lado trasero izquierdo</td>
+<td><input name="item_81" type="radio" value="Bien"/></td>
+<td><input name="item_81" type="radio" value="Mal"/></td>
+<td><textarea name="obs_81"></textarea></td>
+<td><input name="foto_81" type="file"/></td>
+</tr>
+<tr>
+<td>82</td>
+<td>Fijación y condición de amortiguadores lado izquierdo trasero</td>
+<td><input name="item_82" type="radio" value="Bien"/></td>
+<td><input name="item_82" type="radio" value="Mal"/></td>
+<td><textarea name="obs_82"></textarea></td>
+<td><input name="foto_82" type="file"/></td>
+</tr>
+<tr>
+<td>83</td>
+<td>Fijación y condición de luz lateral izquierda</td>
+<td><input name="item_83" type="radio" value="Bien"/></td>
+<td><input name="item_83" type="radio" value="Mal"/></td>
+<td><textarea name="obs_83"></textarea></td>
+<td><input name="foto_83" type="file"/></td>
+</tr>
+<tr>
+<td>84</td>
+<td>Apriete de tuercas en ruedas traseras izquierdas</td>
+<td><input name="item_84" type="radio" value="Bien"/></td>
+<td><input name="item_84" type="radio" value="Mal"/></td>
+<td><textarea name="obs_84"></textarea></td>
+<td><input name="foto_84" type="file"/></td>
+</tr>
+<tr>
+<td>Número</td>
+<td>Descripción del Trabajo</td>
+<td><input name="item_Número" type="radio" value="Bien"/></td>
+<td><input name="item_Número" type="radio" value="Mal"/></td>
+<td><textarea name="obs_Número"></textarea></td>
+<td><input name="foto_Número" type="file"/></td>
+</tr>
+<tr>
+<td>85</td>
+<td>Revisión de presión de neumáticos traseros izquierdos</td>
+<td><input name="item_85" type="radio" value="Bien"/></td>
+<td><input name="item_85" type="radio" value="Mal"/></td>
+<td><textarea name="obs_85"></textarea></td>
+<td><input name="foto_85" type="file"/></td>
+</tr>
+<tr>
+<td>86</td>
+<td>Fijación y presión de neumático de repuesto</td>
+<td><input name="item_86" type="radio" value="Bien"/></td>
+<td><input name="item_86" type="radio" value="Mal"/></td>
+<td><textarea name="obs_86"></textarea></td>
+<td><input name="foto_86" type="file"/></td>
+</tr>
+<tr>
+<td>87</td>
+<td>Fijación y daños de luces traseras</td>
+<td><input name="item_87" type="radio" value="Bien"/></td>
+<td><input name="item_87" type="radio" value="Mal"/></td>
+<td><textarea name="obs_87"></textarea></td>
+<td><input name="foto_87" type="file"/></td>
+</tr>
+<tr>
+<td>88</td>
+<td>Fijación del porta placas</td>
+<td><input name="item_88" type="radio" value="Bien"/></td>
+<td><input name="item_88" type="radio" value="Mal"/></td>
+<td><textarea name="obs_88"></textarea></td>
+<td><input name="foto_88" type="file"/></td>
+</tr>
+<tr>
+<td>89</td>
+<td>Fijación y condicion de loderas traseras</td>
+<td><input name="item_89" type="radio" value="Bien"/></td>
+<td><input name="item_89" type="radio" value="Mal"/></td>
+<td><textarea name="obs_89"></textarea></td>
+<td><input name="foto_89" type="file"/></td>
+</tr>
+<tr>
+<td>90</td>
+<td>Fijación y condicion de gancho de arrastre</td>
+<td><input name="item_90" type="radio" value="Bien"/></td>
+<td><input name="item_90" type="radio" value="Mal"/></td>
+<td><textarea name="obs_90"></textarea></td>
+<td><input name="foto_90" type="file"/></td>
+</tr>
+<tr>
+<td>91</td>
+<td>Presión de aire en neumáticos traseros derechos</td>
+<td><input name="item_91" type="radio" value="Bien"/></td>
+<td><input name="item_91" type="radio" value="Mal"/></td>
+<td><textarea name="obs_91"></textarea></td>
+<td><input name="foto_91" type="file"/></td>
+</tr>
+<tr>
+<td>92</td>
+<td>Revisión de buen estado de bolsas de suspensión lado derecho</td>
+<td><input name="item_92" type="radio" value="Bien"/></td>
+<td><input name="item_92" type="radio" value="Mal"/></td>
+<td><textarea name="obs_92"></textarea></td>
+<td><input name="foto_92" type="file"/></td>
+</tr>
+<tr>
+<td>93</td>
+<td>Apriete de tuercas en ruedas traseras derechas</td>
+<td><input name="item_93" type="radio" value="Bien"/></td>
+<td><input name="item_93" type="radio" value="Mal"/></td>
+<td><textarea name="obs_93"></textarea></td>
+<td><input name="foto_93" type="file"/></td>
+</tr>
+<tr>
+<td>94</td>
+<td>Fijación y condición de amortiguadores lado derecho trasero</td>
+<td><input name="item_94" type="radio" value="Bien"/></td>
+<td><input name="item_94" type="radio" value="Mal"/></td>
+<td><textarea name="obs_94"></textarea></td>
+<td><input name="foto_94" type="file"/></td>
+</tr>
+<tr>
+<td>95</td>
+<td>Fijación y condición de tirantes lado derecho</td>
+<td><input name="item_95" type="radio" value="Bien"/></td>
+<td><input name="item_95" type="radio" value="Mal"/></td>
+<td><textarea name="obs_95"></textarea></td>
+<td><input name="foto_95" type="file"/></td>
+</tr>
+<tr>
+<td>96</td>
+<td>Revisión de sensores del ECAS</td>
+<td><input name="item_96" type="radio" value="Bien"/></td>
+<td><input name="item_96" type="radio" value="Mal"/></td>
+<td><textarea name="obs_96"></textarea></td>
+<td><input name="foto_96" type="file"/></td>
+</tr>
+<tr>
+<td>97</td>
+<td>Fijación y condición de válvula solenoide del ECAS</td>
+<td><input name="item_97" type="radio" value="Bien"/></td>
+<td><input name="item_97" type="radio" value="Mal"/></td>
+<td><textarea name="obs_97"></textarea></td>
+<td><input name="foto_97" type="file"/></td>
+</tr>
+<tr>
+<td>98</td>
+<td>Fijación y estado de tanque de combustible lado derecho</td>
+<td><input name="item_98" type="radio" value="Bien"/></td>
+<td><input name="item_98" type="radio" value="Mal"/></td>
+<td><textarea name="obs_98"></textarea></td>
+<td><input name="foto_98" type="file"/></td>
+</tr>
+<tr>
+<td>99</td>
+<td>Fijación del tanque de combustible, tapón y arnés</td>
+<td><input name="item_99" type="radio" value="Bien"/></td>
+<td><input name="item_99" type="radio" value="Mal"/></td>
+<td><textarea name="obs_99"></textarea></td>
+<td><input name="foto_99" type="file"/></td>
+</tr>
+<tr>
+<td>100</td>
+<td>Funcionamiento de llaves del tapón de combustible</td>
+<td><input name="item_100" type="radio" value="Bien"/></td>
+<td><input name="item_100" type="radio" value="Mal"/></td>
+<td><textarea name="obs_100"></textarea></td>
+<td><input name="foto_100" type="file"/></td>
+</tr>
+<tr>
+<td>101</td>
+<td>Nivel de combustible tanque lado derecho</td>
+<td><input name="item_101" type="radio" value="Bien"/></td>
+<td><input name="item_101" type="radio" value="Mal"/></td>
+<td><textarea name="obs_101"></textarea></td>
+<td><input name="foto_101" type="file"/></td>
+</tr>
+<tr>
+<td>102</td>
+<td>Fijación del deposito del AdBlue</td>
+<td><input name="item_102" type="radio" value="Bien"/></td>
+<td><input name="item_102" type="radio" value="Mal"/></td>
+<td><textarea name="obs_102"></textarea></td>
+<td><input name="foto_102" type="file"/></td>
+</tr>
+<tr>
+<td>103</td>
+<td>Verificación del nivel del AdBlue</td>
+<td><input name="item_103" type="radio" value="Bien"/></td>
+<td><input name="item_103" type="radio" value="Mal"/></td>
+<td><textarea name="obs_103"></textarea></td>
+<td><input name="foto_103" type="file"/></td>
+</tr>
+<tr>
+<td>104</td>
+<td>Verificación del tapón del deposito del AdBlue</td>
+<td><input name="item_104" type="radio" value="Bien"/></td>
+<td><input name="item_104" type="radio" value="Mal"/></td>
+<td><textarea name="obs_104"></textarea></td>
+<td><input name="foto_104" type="file"/></td>
+</tr>
+<tr>
+<td>105</td>
+<td>Fijación y daños en carcasa del filtro de Aire</td>
+<td><input name="item_105" type="radio" value="Bien"/></td>
+<td><input name="item_105" type="radio" value="Mal"/></td>
+<td><textarea name="obs_105"></textarea></td>
+<td><input name="foto_105" type="file"/></td>
+</tr>
+<tr>
+<td>106</td>
+<td>Condición del elemento del filtro de aire</td>
+<td><input name="item_106" type="radio" value="Bien"/></td>
+<td><input name="item_106" type="radio" value="Mal"/></td>
+<td><textarea name="obs_106"></textarea></td>
+<td><input name="foto_106" type="file"/></td>
+</tr>
+<tr>
+<td>107</td>
+<td>Apriete de abrazaderas de tubería de filtro de aire</td>
+<td><input name="item_107" type="radio" value="Bien"/></td>
+<td><input name="item_107" type="radio" value="Mal"/></td>
+<td><textarea name="obs_107"></textarea></td>
+<td><input name="foto_107" type="file"/></td>
+</tr>
+<tr>
+<td>108</td>
+<td>Fijación de lodera derecha</td>
+<td><input name="item_108" type="radio" value="Bien"/></td>
+<td><input name="item_108" type="radio" value="Mal"/></td>
+<td><textarea name="obs_108"></textarea></td>
+<td><input name="foto_108" type="file"/></td>
+</tr>
+<tr>
+<td>109</td>
+<td>Presión del neumático delantero derecho</td>
+<td><input name="item_109" type="radio" value="Bien"/></td>
+<td><input name="item_109" type="radio" value="Mal"/></td>
+<td><textarea name="obs_109"></textarea></td>
+<td><input name="foto_109" type="file"/></td>
+</tr>
+<tr>
+<td>110</td>
+<td>Condición de rin y tapón de rueda delantera derecha</td>
+<td><input name="item_110" type="radio" value="Bien"/></td>
+<td><input name="item_110" type="radio" value="Mal"/></td>
+<td><textarea name="obs_110"></textarea></td>
+<td><input name="foto_110" type="file"/></td>
+</tr>
+<tr>
+<td>111</td>
+<td>Apriete de tuercas de rueda delantera derecha</td>
+<td><input name="item_111" type="radio" value="Bien"/></td>
+<td><input name="item_111" type="radio" value="Mal"/></td>
+<td><textarea name="obs_111"></textarea></td>
+<td><input name="foto_111" type="file"/></td>
+</tr>
+<tr>
+<td>112</td>
+<td>Confirmación de número de serie VIN</td>
+<td><input name="item_112" type="radio" value="Bien"/></td>
+<td><input name="item_112" type="radio" value="Mal"/></td>
+<td><textarea name="obs_112"></textarea></td>
+<td><input name="foto_112" type="file"/></td>
+</tr>
+<tr>
+<td>113</td>
+<td>Condición y tensión de bandas del motor</td>
+<td><input name="item_113" type="radio" value="Bien"/></td>
+<td><input name="item_113" type="radio" value="Mal"/></td>
+<td><textarea name="obs_113"></textarea></td>
+<td><input name="foto_113" type="file"/></td>
+</tr>
+<tr>
+<td>114</td>
+<td>Fijación y enrutamiento del arnés sobre el motor</td>
+<td><input name="item_114" type="radio" value="Bien"/></td>
+<td><input name="item_114" type="radio" value="Mal"/></td>
+<td><textarea name="obs_114"></textarea></td>
+<td><input name="foto_114" type="file"/></td>
+</tr>
+<tr>
+<td>115</td>
+<td>Fijación de soportes del motor</td>
+<td><input name="item_115" type="radio" value="Bien"/></td>
+<td><input name="item_115" type="radio" value="Mal"/></td>
+<td><textarea name="obs_115"></textarea></td>
+<td><input name="foto_115" type="file"/></td>
+</tr>
+<tr>
+<td>116</td>
+<td>Fijación del radiador y postenfriador</td>
+<td><input name="item_116" type="radio" value="Bien"/></td>
+<td><input name="item_116" type="radio" value="Mal"/></td>
+<td><textarea name="obs_116"></textarea></td>
+<td><input name="foto_116" type="file"/></td>
+</tr>
+<tr>
+<td>117</td>
+<td>Fijación de abrazaderas del postenfriador</td>
+<td><input name="item_117" type="radio" value="Bien"/></td>
+<td><input name="item_117" type="radio" value="Mal"/></td>
+<td><textarea name="obs_117"></textarea></td>
+<td><input name="foto_117" type="file"/></td>
+</tr>
+<tr>
+<td>118</td>
+<td>Fijación del compresor del A/A</td>
+<td><input name="item_118" type="radio" value="Bien"/></td>
+<td><input name="item_118" type="radio" value="Mal"/></td>
+<td><textarea name="obs_118"></textarea></td>
+<td><input name="foto_118" type="file"/></td>
+</tr>
+<tr>
+<td>119</td>
+<td>Fijación del soporte de la cabina</td>
+<td><input name="item_119" type="radio" value="Bien"/></td>
+<td><input name="item_119" type="radio" value="Mal"/></td>
+<td><textarea name="obs_119"></textarea></td>
+<td><input name="foto_119" type="file"/></td>
+</tr>
+<tr>
+<td>120</td>
+<td>Fijación de la lodera delantera derecha</td>
+<td><input name="item_120" type="radio" value="Bien"/></td>
+<td><input name="item_120" type="radio" value="Mal"/></td>
+<td><textarea name="obs_120"></textarea></td>
+<td><input name="foto_120" type="file"/></td>
+</tr>
+<tr>
+<td>121</td>
+<td>Fijación y apriete del gato de levante de la cabina</td>
+<td><input name="item_121" type="radio" value="Bien"/></td>
+<td><input name="item_121" type="radio" value="Mal"/></td>
+<td><textarea name="obs_121"></textarea></td>
+<td><input name="foto_121" type="file"/></td>
+</tr>
+<tr>
+<td>122</td>
+<td>Fijación y condición de mangueras de gato de levante</td>
+<td><input name="item_122" type="radio" value="Bien"/></td>
+<td><input name="item_122" type="radio" value="Mal"/></td>
+<td><textarea name="obs_122"></textarea></td>
+<td><input name="foto_122" type="file"/></td>
+</tr>
+<tr>
+<td>123</td>
+<td>Fijación de percha y columpio de suspensión delantera</td>
+<td><input name="item_123" type="radio" value="Bien"/></td>
+<td><input name="item_123" type="radio" value="Mal"/></td>
+<td><textarea name="obs_123"></textarea></td>
+<td><input name="foto_123" type="file"/></td>
+</tr>
+<tr>
+<td>124</td>
+<td>Fijación del amortiguador delantero derecho</td>
+<td><input name="item_124" type="radio" value="Bien"/></td>
+<td><input name="item_124" type="radio" value="Mal"/></td>
+<td><textarea name="obs_124"></textarea></td>
+<td><input name="foto_124" type="file"/></td>
+</tr>
+<tr>
+<td>125</td>
+<td>Fijación de manguera y cámara de freno delantero derecho</td>
+<td><input name="item_125" type="radio" value="Bien"/></td>
+<td><input name="item_125" type="radio" value="Mal"/></td>
+<td><textarea name="obs_125"></textarea></td>
+<td><input name="foto_125" type="file"/></td>
+</tr>
+<tr>
+<td>126</td>
+<td>Fijación y condición del cable del ABS</td>
+<td><input name="item_126" type="radio" value="Bien"/></td>
+<td><input name="item_126" type="radio" value="Mal"/></td>
+<td><textarea name="obs_126"></textarea></td>
+<td><input name="foto_126" type="file"/></td>
+</tr>
+<tr>
+<td>127</td>
+<td>Funcionamiento del sistema para bajar la cabina</td>
+<td><input name="item_127" type="radio" value="Bien"/></td>
+<td><input name="item_127" type="radio" value="Mal"/></td>
+<td><textarea name="obs_127"></textarea></td>
+<td><input name="foto_127" type="file"/></td>
+</tr>
+<tr>
+<td>128</td>
+<td>Confirmación de enganche de seguros de bloqueo de cabina</td>
+<td><input name="item_128" type="radio" value="Bien"/></td>
+<td><input name="item_128" type="radio" value="Mal"/></td>
+<td><textarea name="obs_128"></textarea></td>
+<td><input name="foto_128" type="file"/></td>
+</tr>
+<tr>
+<td>129</td>
+<td>Confirmación del cierre de la tapa frontal</td>
+<td><input name="item_129" type="radio" value="Bien"/></td>
+<td><input name="item_129" type="radio" value="Mal"/></td>
+<td><textarea name="obs_129"></textarea></td>
+<td><input name="foto_129" type="file"/></td>
+</tr>
+<tr>
+<td>Número</td>
+<td>Descripción del Trabajo</td>
+<td><input name="item_Número" type="radio" value="Bien"/></td>
+<td><input name="item_Número" type="radio" value="Mal"/></td>
+<td><textarea name="obs_Número"></textarea></td>
+<td><input name="foto_Número" type="file"/></td>
+</tr>
+<tr>
+<td>130</td>
+<td>Fijación del asiento del Conductor</td>
+<td><input name="item_130" type="radio" value="Bien"/></td>
+<td><input name="item_130" type="radio" value="Mal"/></td>
+<td><textarea name="obs_130"></textarea></td>
+<td><input name="foto_130" type="file"/></td>
+</tr>
+<tr>
+<td>131</td>
+<td>Verificar funcionamiento de ajuste del asiento del conductor</td>
+<td><input name="item_131" type="radio" value="Bien"/></td>
+<td><input name="item_131" type="radio" value="Mal"/></td>
+<td><textarea name="obs_131"></textarea></td>
+<td><input name="foto_131" type="file"/></td>
+</tr>
+<tr>
+<td>132</td>
+<td>Funcionamiento del cinturón de seguridad</td>
+<td><input name="item_132" type="radio" value="Bien"/></td>
+<td><input name="item_132" type="radio" value="Mal"/></td>
+<td><textarea name="obs_132"></textarea></td>
+<td><input name="foto_132" type="file"/></td>
+</tr>
+<tr>
+<td>133</td>
+<td>Fijación de viseras y espejo retrovisor</td>
+<td><input name="item_133" type="radio" value="Bien"/></td>
+<td><input name="item_133" type="radio" value="Mal"/></td>
+<td><textarea name="obs_133"></textarea></td>
+<td><input name="foto_133" type="file"/></td>
+</tr>
+<tr>
+<td>134</td>
+<td>Funcionamiento de espejos eléctricos</td>
+<td><input name="item_134" type="radio" value="Bien"/></td>
+<td><input name="item_134" type="radio" value="Mal"/></td>
+<td><textarea name="obs_134"></textarea></td>
+<td><input name="foto_134" type="file"/></td>
+</tr>
+<tr>
+<td>135</td>
+<td>Funcionamiento de ventanillas eléctricas</td>
+<td><input name="item_135" type="radio" value="Bien"/></td>
+<td><input name="item_135" type="radio" value="Mal"/></td>
+<td><textarea name="obs_135"></textarea></td>
+<td><input name="foto_135" type="file"/></td>
+</tr>
+<tr>
+<td>136</td>
+<td>Fijación y ajustes del volante de dirección</td>
+<td><input name="item_136" type="radio" value="Bien"/></td>
+<td><input name="item_136" type="radio" value="Mal"/></td>
+<td><textarea name="obs_136"></textarea></td>
+<td><input name="foto_136" type="file"/></td>
+</tr>
+<tr>
+<td>137</td>
+<td>Funcionamiento de los controles al volante </td>
+<td><input name="item_137" type="radio" value="Bien"/></td>
+<td><input name="item_137" type="radio" value="Mal"/></td>
+<td><textarea name="obs_137"></textarea></td>
+<td><input name="foto_137" type="file"/></td>
+</tr>
+<tr>
+<td>138</td>
+<td>Funcionamiento del freno de estacionamiento</td>
+<td><input name="item_138" type="radio" value="Bien"/></td>
+<td><input name="item_138" type="radio" value="Mal"/></td>
+<td><textarea name="obs_138"></textarea></td>
+<td><input name="foto_138" type="file"/></td>
+</tr>
+<tr>
+<td>139</td>
+<td>Funcionamiento del Interruptor de encendido</td>
+<td><input name="item_139" type="radio" value="Bien"/></td>
+<td><input name="item_139" type="radio" value="Mal"/></td>
+<td><textarea name="obs_139"></textarea></td>
+<td><input name="foto_139" type="file"/></td>
+</tr>
+<tr>
+<td>140</td>
+<td>Condición de arranque del motor y ralentí</td>
+<td><input name="item_140" type="radio" value="Bien"/></td>
+<td><input name="item_140" type="radio" value="Mal"/></td>
+<td><textarea name="obs_140"></textarea></td>
+<td><input name="foto_140" type="file"/></td>
+</tr>
+<tr>
+<td>141</td>
+<td>Condición y función del pedal del acelerador</td>
+<td><input name="item_141" type="radio" value="Bien"/></td>
+<td><input name="item_141" type="radio" value="Mal"/></td>
+<td><textarea name="obs_141"></textarea></td>
+<td><input name="foto_141" type="file"/></td>
+</tr>
+<tr>
+<td>142</td>
+<td>Revisión de gases de escape</td>
+<td><input name="item_142" type="radio" value="Bien"/></td>
+<td><input name="item_142" type="radio" value="Mal"/></td>
+<td><textarea name="obs_142"></textarea></td>
+<td><input name="foto_142" type="file"/></td>
+</tr>
+<tr>
+<td>143</td>
+<td>Funcionamiento de medidores (RPM,Comb,AdBlue,Temp)</td>
+<td><input name="item_143" type="radio" value="Bien"/></td>
+<td><input name="item_143" type="radio" value="Mal"/></td>
+<td><textarea name="obs_143"></textarea></td>
+<td><input name="foto_143" type="file"/></td>
+</tr>
+<tr>
+<td>144</td>
+<td>Funcionamiento de testigos del tablero y alarmas</td>
+<td><input name="item_144" type="radio" value="Bien"/></td>
+<td><input name="item_144" type="radio" value="Mal"/></td>
+<td><textarea name="obs_144"></textarea></td>
+<td><input name="foto_144" type="file"/></td>
+</tr>
+<tr>
+<td>145</td>
+<td>Verificar presión de aceite del motor y carga de alternador</td>
+<td><input name="item_145" type="radio" value="Bien"/></td>
+<td><input name="item_145" type="radio" value="Mal"/></td>
+<td><textarea name="obs_145"></textarea></td>
+<td><input name="foto_145" type="file"/></td>
+</tr>
+<tr>
+<td>146</td>
+<td>Funcionamiento de faros (luces bajas, altas y neblineros)</td>
+<td><input name="item_146" type="radio" value="Bien"/></td>
+<td><input name="item_146" type="radio" value="Mal"/></td>
+<td><textarea name="obs_146"></textarea></td>
+<td><input name="foto_146" type="file"/></td>
+</tr>
+<tr>
+<td>147</td>
+<td>Funcionamiento del control de altura de luces</td>
+<td><input name="item_147" type="radio" value="Bien"/></td>
+<td><input name="item_147" type="radio" value="Mal"/></td>
+<td><textarea name="obs_147"></textarea></td>
+<td><input name="foto_147" type="file"/></td>
+</tr>
+<tr>
+<td>148</td>
+<td>Funcionamiento de luces de freno y direccionales</td>
+<td><input name="item_148" type="radio" value="Bien"/></td>
+<td><input name="item_148" type="radio" value="Mal"/></td>
+<td><textarea name="obs_148"></textarea></td>
+<td><input name="foto_148" type="file"/></td>
+</tr>
+<tr>
+<td>149</td>
+<td>Funcionamiento de luces intermitentes</td>
+<td><input name="item_149" type="radio" value="Bien"/></td>
+<td><input name="item_149" type="radio" value="Mal"/></td>
+<td><textarea name="obs_149"></textarea></td>
+<td><input name="foto_149" type="file"/></td>
+</tr>
+<tr>
+<td>150</td>
+<td>Funcionamiento del testigo del freno de escape</td>
+<td><input name="item_150" type="radio" value="Bien"/></td>
+<td><input name="item_150" type="radio" value="Mal"/></td>
+<td><textarea name="obs_150"></textarea></td>
+<td><input name="foto_150" type="file"/></td>
+</tr>
+<tr>
+<td>151</td>
+<td>Funcionamiento de rociadores y limpiaparabrisas</td>
+<td><input name="item_151" type="radio" value="Bien"/></td>
+<td><input name="item_151" type="radio" value="Mal"/></td>
+<td><textarea name="obs_151"></textarea></td>
+<td><input name="foto_151" type="file"/></td>
+</tr>
+<tr>
+<td>152</td>
+<td>Funcionamiento del claxon</td>
+<td><input name="item_152" type="radio" value="Bien"/></td>
+<td><input name="item_152" type="radio" value="Mal"/></td>
+<td><textarea name="obs_152"></textarea></td>
+<td><input name="foto_152" type="file"/></td>
+</tr>
+<tr>
+<td>153</td>
+<td>Funcionamiento de la palanca del retardador y testigo</td>
+<td><input name="item_153" type="radio" value="Bien"/></td>
+<td><input name="item_153" type="radio" value="Mal"/></td>
+<td><textarea name="obs_153"></textarea></td>
+<td><input name="foto_153" type="file"/></td>
+</tr>
+<tr>
+<td>154</td>
+<td>Funcionamiento de todos los interruptores del tablero</td>
+<td><input name="item_154" type="radio" value="Bien"/></td>
+<td><input name="item_154" type="radio" value="Mal"/></td>
+<td><textarea name="obs_154"></textarea></td>
+<td><input name="foto_154" type="file"/></td>
+</tr>
+<tr>
+<td>155</td>
+<td>Funcionamiento del radio y pantalla táctil</td>
+<td><input name="item_155" type="radio" value="Bien"/></td>
+<td><input name="item_155" type="radio" value="Mal"/></td>
+<td><textarea name="obs_155"></textarea></td>
+<td><input name="foto_155" type="file"/></td>
+</tr>
+<tr>
+<td>156</td>
+<td>Funcionamiento de la computadora de viaje</td>
+<td><input name="item_156" type="radio" value="Bien"/></td>
+<td><input name="item_156" type="radio" value="Mal"/></td>
+<td><textarea name="obs_156"></textarea></td>
+<td><input name="foto_156" type="file"/></td>
+</tr>
+<tr>
+<td>157</td>
+<td>Funcionamiento del Aire Acondicionado</td>
+<td><input name="item_157" type="radio" value="Bien"/></td>
+<td><input name="item_157" type="radio" value="Mal"/></td>
+<td><textarea name="obs_157"></textarea></td>
+<td><input name="foto_157" type="file"/></td>
+</tr>
+<tr>
+<td>158</td>
+<td>Funcionamiento de la ventilación y calefacción</td>
+<td><input name="item_158" type="radio" value="Bien"/></td>
+<td><input name="item_158" type="radio" value="Mal"/></td>
+<td><textarea name="obs_158"></textarea></td>
+<td><input name="foto_158" type="file"/></td>
+</tr>
+<tr>
+<td>159</td>
+<td>Verificar funcionamiento del APU</td>
+<td><input name="item_159" type="radio" value="Bien"/></td>
+<td><input name="item_159" type="radio" value="Mal"/></td>
+<td><textarea name="obs_159"></textarea></td>
+<td><input name="foto_159" type="file"/></td>
+</tr>
+<tr>
+<td>160</td>
+<td>Condición de carga de aire en los tanques</td>
+<td><input name="item_160" type="radio" value="Bien"/></td>
+<td><input name="item_160" type="radio" value="Mal"/></td>
+<td><textarea name="obs_160"></textarea></td>
+<td><input name="foto_160" type="file"/></td>
+</tr>
+<tr>
+<td>161</td>
+<td>Verificar juego libre en el pedal del freno y embrague</td>
+<td><input name="item_161" type="radio" value="Bien"/></td>
+<td><input name="item_161" type="radio" value="Mal"/></td>
+<td><textarea name="obs_161"></textarea></td>
+<td><input name="foto_161" type="file"/></td>
+</tr>
+<tr>
+<td>162</td>
+<td>Verificar funcionamiento y corte del embrague</td>
+<td><input name="item_162" type="radio" value="Bien"/></td>
+<td><input name="item_162" type="radio" value="Mal"/></td>
+<td><textarea name="obs_162"></textarea></td>
+<td><input name="foto_162" type="file"/></td>
+</tr>
+<tr>
+<td>163</td>
+<td>Fijación y condición de charola intermedia</td>
+<td><input name="item_163" type="radio" value="Bien"/></td>
+<td><input name="item_163" type="radio" value="Mal"/></td>
+<td><textarea name="obs_163"></textarea></td>
+<td><input name="foto_163" type="file"/></td>
+</tr>
+<tr>
+<td>164</td>
+<td>Fijación y condición de asiento de copiloto y cinturón de s.</td>
+<td><input name="item_164" type="radio" value="Bien"/></td>
+<td><input name="item_164" type="radio" value="Mal"/></td>
+<td><textarea name="obs_164"></textarea></td>
+<td><input name="foto_164" type="file"/></td>
+</tr>
+<tr>
+<td>165</td>
+<td>Funcionamiento de luz interna de cabina</td>
+<td><input name="item_165" type="radio" value="Bien"/></td>
+<td><input name="item_165" type="radio" value="Mal"/></td>
+<td><textarea name="obs_165"></textarea></td>
+<td><input name="foto_165" type="file"/></td>
+</tr>
+<tr>
+<td>166</td>
+<td>Verificar daños internos en cabina y tablero</td>
+<td><input name="item_166" type="radio" value="Bien"/></td>
+<td><input name="item_166" type="radio" value="Mal"/></td>
+<td><textarea name="obs_166"></textarea></td>
+<td><input name="foto_166" type="file"/></td>
+</tr>
+<tr>
+<td>167</td>
+<td>Verificar daños en el piso de la cabina</td>
+<td><input name="item_167" type="radio" value="Bien"/></td>
+<td><input name="item_167" type="radio" value="Mal"/></td>
+<td><textarea name="obs_167"></textarea></td>
+<td><input name="foto_167" type="file"/></td>
+</tr>
+<tr>
+<td>168</td>
+<td>Condición de tapa de fusibles y fusibles de cabina</td>
+<td><input name="item_168" type="radio" value="Bien"/></td>
+<td><input name="item_168" type="radio" value="Mal"/></td>
+<td><textarea name="obs_168"></textarea></td>
+<td><input name="foto_168" type="file"/></td>
+</tr>
+<tr>
+<td>169</td>
+<td>Verificar condición de camarote</td>
+<td><input name="item_169" type="radio" value="Bien"/></td>
+<td><input name="item_169" type="radio" value="Mal"/></td>
+<td><textarea name="obs_169"></textarea></td>
+<td><input name="foto_169" type="file"/></td>
+</tr>
+<tr>
+<td>170</td>
+<td>Verificar daños en asientos</td>
+<td><input name="item_170" type="radio" value="Bien"/></td>
+<td><input name="item_170" type="radio" value="Mal"/></td>
+<td><textarea name="obs_170"></textarea></td>
+<td><input name="foto_170" type="file"/></td>
+</tr>
+<tr>
+<td>171</td>
+<td>Verificar limpieza interna de cabina.</td>
+<td><input name="item_171" type="radio" value="Bien"/></td>
+<td><input name="item_171" type="radio" value="Mal"/></td>
+<td><textarea name="obs_171"></textarea></td>
+<td><input name="foto_171" type="file"/></td>
+</tr>
+<tr>
+<td>Número</td>
+<td>Descripción del Trabajo</td>
+<td><input name="item_Número" type="radio" value="Bien"/></td>
+<td><input name="item_Número" type="radio" value="Mal"/></td>
+<td><textarea name="obs_Número"></textarea></td>
+<td><input name="foto_Número" type="file"/></td>
+</tr>
+<tr>
+<td>172</td>
+<td>Revisión de fugas del refrigerante</td>
+<td><input name="item_172" type="radio" value="Bien"/></td>
+<td><input name="item_172" type="radio" value="Mal"/></td>
+<td><textarea name="obs_172"></textarea></td>
+<td><input name="foto_172" type="file"/></td>
+</tr>
+<tr>
+<td>173</td>
+<td>Revisión de fugas de aceite del motor</td>
+<td><input name="item_173" type="radio" value="Bien"/></td>
+<td><input name="item_173" type="radio" value="Mal"/></td>
+<td><textarea name="obs_173"></textarea></td>
+<td><input name="foto_173" type="file"/></td>
+</tr>
+<tr>
+<td>174</td>
+<td>Revisión de fugas de combustible</td>
+<td><input name="item_174" type="radio" value="Bien"/></td>
+<td><input name="item_174" type="radio" value="Mal"/></td>
+<td><textarea name="obs_174"></textarea></td>
+<td><input name="foto_174" type="file"/></td>
+</tr>
+<tr>
+<td>175</td>
+<td>Apriete de tuercas de muelles delanteras y barra estabilizadora</td>
+<td><input name="item_175" type="radio" value="Bien"/></td>
+<td><input name="item_175" type="radio" value="Mal"/></td>
+<td><textarea name="obs_175"></textarea></td>
+<td><input name="foto_175" type="file"/></td>
+</tr>
+<tr>
+<td>176</td>
+<td>Apriete de Soportes de motor</td>
+<td><input name="item_176" type="radio" value="Bien"/></td>
+<td><input name="item_176" type="radio" value="Mal"/></td>
+<td><textarea name="obs_176"></textarea></td>
+<td><input name="foto_176" type="file"/></td>
+</tr>
+<tr>
+<td>177</td>
+<td>Apriete de tornillos de caja de velocidades</td>
+<td><input name="item_177" type="radio" value="Bien"/></td>
+<td><input name="item_177" type="radio" value="Mal"/></td>
+<td><textarea name="obs_177"></textarea></td>
+<td><input name="foto_177" type="file"/></td>
+</tr>
+<tr>
+<td>178</td>
+<td>Fijación  y condición del cilindro esclavo del embrague</td>
+<td><input name="item_178" type="radio" value="Bien"/></td>
+<td><input name="item_178" type="radio" value="Mal"/></td>
+<td><textarea name="obs_178"></textarea></td>
+<td><input name="foto_178" type="file"/></td>
+</tr>
+<tr>
+<td>179</td>
+<td>Fijación y condición  de palanca de transmisión</td>
+<td><input name="item_179" type="radio" value="Bien"/></td>
+<td><input name="item_179" type="radio" value="Mal"/></td>
+<td><textarea name="obs_179"></textarea></td>
+<td><input name="foto_179" type="file"/></td>
+</tr>
+<tr>
+<td>180</td>
+<td>Fijación y condición del cable 7 vías</td>
+<td><input name="item_180" type="radio" value="Bien"/></td>
+<td><input name="item_180" type="radio" value="Mal"/></td>
+<td><textarea name="obs_180"></textarea></td>
+<td><input name="foto_180" type="file"/></td>
+</tr>
+<tr>
+<td>181</td>
+<td>Fijación y enrutamiento de los arnes del vehículo</td>
+<td><input name="item_181" type="radio" value="Bien"/></td>
+<td><input name="item_181" type="radio" value="Mal"/></td>
+<td><textarea name="obs_181"></textarea></td>
+<td><input name="foto_181" type="file"/></td>
+</tr>
+<tr>
+<td>182</td>
+<td>Verificar nivel de aceite de transmisión</td>
+<td><input name="item_182" type="radio" value="Bien"/></td>
+<td><input name="item_182" type="radio" value="Mal"/></td>
+<td><textarea name="obs_182"></textarea></td>
+<td><input name="foto_182" type="file"/></td>
+</tr>
+<tr>
+<td>183</td>
+<td>Fijación y conexión de arneses sobre la transmisión</td>
+<td><input name="item_183" type="radio" value="Bien"/></td>
+<td><input name="item_183" type="radio" value="Mal"/></td>
+<td><textarea name="obs_183"></textarea></td>
+<td><input name="foto_183" type="file"/></td>
+</tr>
+<tr>
+<td>184</td>
+<td>Verificación de nivel de aceite del retardador</td>
+<td><input name="item_184" type="radio" value="Bien"/></td>
+<td><input name="item_184" type="radio" value="Mal"/></td>
+<td><textarea name="obs_184"></textarea></td>
+<td><input name="foto_184" type="file"/></td>
+</tr>
+<tr>
+<td>185</td>
+<td>Revisar abrazaderas de enfriador de retardador</td>
+<td><input name="item_185" type="radio" value="Bien"/></td>
+<td><input name="item_185" type="radio" value="Mal"/></td>
+<td><textarea name="obs_185"></textarea></td>
+<td><input name="foto_185" type="file"/></td>
+</tr>
+<tr>
+<td>186</td>
+<td>Rfijación y estado de filtro secador de aire</td>
+<td><input name="item_186" type="radio" value="Bien"/></td>
+<td><input name="item_186" type="radio" value="Mal"/></td>
+<td><textarea name="obs_186"></textarea></td>
+<td><input name="foto_186" type="file"/></td>
+</tr>
+<tr>
+<td>187</td>
+<td>Fijación y conexión de arneses y sensores del silenciador</td>
+<td><input name="item_187" type="radio" value="Bien"/></td>
+<td><input name="item_187" type="radio" value="Mal"/></td>
+<td><textarea name="obs_187"></textarea></td>
+<td><input name="foto_187" type="file"/></td>
+</tr>
+<tr>
+<td>188</td>
+<td>Fijación del soporte central de la transmisión</td>
+<td><input name="item_188" type="radio" value="Bien"/></td>
+<td><input name="item_188" type="radio" value="Mal"/></td>
+<td><textarea name="obs_188"></textarea></td>
+<td><input name="foto_188" type="file"/></td>
+</tr>
+<tr>
+<td>189</td>
+<td>Apriete de bridas de conexión de flecha cardan</td>
+<td><input name="item_189" type="radio" value="Bien"/></td>
+<td><input name="item_189" type="radio" value="Mal"/></td>
+<td><textarea name="obs_189"></textarea></td>
+<td><input name="foto_189" type="file"/></td>
+</tr>
+<tr>
+<td>190</td>
+<td>Verificar alineación de flecha cardan</td>
+<td><input name="item_190" type="radio" value="Bien"/></td>
+<td><input name="item_190" type="radio" value="Mal"/></td>
+<td><textarea name="obs_190"></textarea></td>
+<td><input name="foto_190" type="file"/></td>
+</tr>
+<tr>
+<td>191</td>
+<td>Fijación y enrutamiento de mangueras sistema neumatico</td>
+<td><input name="item_191" type="radio" value="Bien"/></td>
+<td><input name="item_191" type="radio" value="Mal"/></td>
+<td><textarea name="obs_191"></textarea></td>
+<td><input name="foto_191" type="file"/></td>
+</tr>
+<tr>
+<td>192</td>
+<td>Fijación y condición de camaras de freno traseras</td>
+<td><input name="item_192" type="radio" value="Bien"/></td>
+<td><input name="item_192" type="radio" value="Mal"/></td>
+<td><textarea name="obs_192"></textarea></td>
+<td><input name="foto_192" type="file"/></td>
+</tr>
+<tr>
+<td>193</td>
+<td>Fijación y condición de válvulas sistema de frenos</td>
+<td><input name="item_193" type="radio" value="Bien"/></td>
+<td><input name="item_193" type="radio" value="Mal"/></td>
+<td><textarea name="obs_193"></textarea></td>
+<td><input name="foto_193" type="file"/></td>
+</tr>
+<tr>
+<td>194</td>
+<td>Apriete de barras en V de la suspensión</td>
+<td><input name="item_194" type="radio" value="Bien"/></td>
+<td><input name="item_194" type="radio" value="Mal"/></td>
+<td><textarea name="obs_194"></textarea></td>
+<td><input name="foto_194" type="file"/></td>
+</tr>
+<tr>
+<td>195</td>
+<td>Fijación de amortiguadores traseros</td>
+<td><input name="item_195" type="radio" value="Bien"/></td>
+<td><input name="item_195" type="radio" value="Mal"/></td>
+<td><textarea name="obs_195"></textarea></td>
+<td><input name="foto_195" type="file"/></td>
+</tr>
+<tr>
+<td>196</td>
+<td>Fijación de mangueras y sensores del ABS</td>
+<td><input name="item_196" type="radio" value="Bien"/></td>
+<td><input name="item_196" type="radio" value="Mal"/></td>
+<td><textarea name="obs_196"></textarea></td>
+<td><input name="foto_196" type="file"/></td>
+</tr>
+<tr>
+<td>197</td>
+<td>Verificar nivel del aceite del Interdiferencial</td>
+<td><input name="item_197" type="radio" value="Bien"/></td>
+<td><input name="item_197" type="radio" value="Mal"/></td>
+<td><textarea name="obs_197"></textarea></td>
+<td><input name="foto_197" type="file"/></td>
+</tr>
+<tr>
+<td>198</td>
+<td>Apriete de tornillos del diferencial e Interdiferencial</td>
+<td><input name="item_198" type="radio" value="Bien"/></td>
+<td><input name="item_198" type="radio" value="Mal"/></td>
+<td><textarea name="obs_198"></textarea></td>
+<td><input name="foto_198" type="file"/></td>
+</tr>
+<tr>
+<td>199</td>
+<td>Verificar nivel del aceite del diferencial</td>
+<td><input name="item_199" type="radio" value="Bien"/></td>
+<td><input name="item_199" type="radio" value="Mal"/></td>
+<td><textarea name="obs_199"></textarea></td>
+<td><input name="foto_199" type="file"/></td>
+</tr>
+<tr>
+<td>200</td>
+<td>Fijación y condición de tanque de aire trasero</td>
+<td><input name="item_200" type="radio" value="Bien"/></td>
+<td><input name="item_200" type="radio" value="Mal"/></td>
+<td><textarea name="obs_200"></textarea></td>
+<td><input name="foto_200" type="file"/></td>
+</tr>
+<tr>
+<td>201</td>
+<td>Fijación y condición de mangueras de aire para remolque</td>
+<td><input name="item_201" type="radio" value="Bien"/></td>
+<td><input name="item_201" type="radio" value="Mal"/></td>
+<td><textarea name="obs_201"></textarea></td>
+<td><input name="foto_201" type="file"/></td>
+</tr>
+<tr>
+<td>Número</td>
+<td>Descripción del Trabajo</td>
+<td><input name="item_Número" type="radio" value="Bien"/></td>
+<td><input name="item_Número" type="radio" value="Mal"/></td>
+<td><textarea name="obs_Número"></textarea></td>
+<td><input name="foto_Número" type="file"/></td>
+</tr>
+<tr>
+<td>202</td>
+<td>Revisión del Factor K en el Tablero de Instrumentos</td>
+<td><input name="item_202" type="radio" value="Bien"/></td>
+<td><input name="item_202" type="radio" value="Mal"/></td>
+<td><textarea name="obs_202"></textarea></td>
+<td><input name="foto_202" type="file"/></td>
+</tr>
+<tr>
+<td>203</td>
+<td>Revisión de parametros en el ECM del Motor</td>
+<td><input name="item_203" type="radio" value="Bien"/></td>
+<td><input name="item_203" type="radio" value="Mal"/></td>
+<td><textarea name="obs_203"></textarea></td>
+<td><input name="foto_203" type="file"/></td>
+</tr>
+<tr>
+<td>204</td>
+<td>Borrado de códigos del ECM del Motor</td>
+<td><input name="item_204" type="radio" value="Bien"/></td>
+<td><input name="item_204" type="radio" value="Mal"/></td>
+<td><textarea name="obs_204"></textarea></td>
+<td><input name="foto_204" type="file"/></td>
+</tr>
+<tr>
+<td>205</td>
+<td>Calibración del ECAS ( Suspensión)</td>
+<td><input name="item_205" type="radio" value="Bien"/></td>
+<td><input name="item_205" type="radio" value="Mal"/></td>
+<td><textarea name="obs_205"></textarea></td>
+<td><input name="foto_205" type="file"/></td>
+</tr>
+<tr>
+<td>206</td>
+<td>Verificación y borrado de códigos de ABS</td>
+<td><input name="item_206" type="radio" value="Bien"/></td>
+<td><input name="item_206" type="radio" value="Mal"/></td>
+<td><textarea name="obs_206"></textarea></td>
+<td><input name="foto_206" type="file"/></td>
+</tr>
+<tr>
+<td>207</td>
+<td>Configuración de Idioma en el sistema multimedía</td>
+<td><input name="item_207" type="radio" value="Bien"/></td>
+<td><input name="item_207" type="radio" value="Mal"/></td>
+<td><textarea name="obs_207"></textarea></td>
+<td><input name="foto_207" type="file"/></td>
+</tr>
+<tr>
+<td>208</td>
+<td>Configuración de baterías en el tablero de Instrumentos</td>
+<td><input name="item_208" type="radio" value="Bien"/></td>
+<td><input name="item_208" type="radio" value="Mal"/></td>
+<td><textarea name="obs_208"></textarea></td>
+<td><input name="foto_208" type="file"/></td>
+</tr>
+<tr>
+<td>209</td>
+<td>Comprobación  del funcionamiento del control remoto del ECAS</td>
+<td><input name="item_209" type="radio" value="Bien"/></td>
+<td><input name="item_209" type="radio" value="Mal"/></td>
+<td><textarea name="obs_209"></textarea></td>
+<td><input name="foto_209" type="file"/></td>
+</tr>
+<tr>
+<td>Número</td>
+<td>Descripción del Trabajo</td>
+<td><input name="item_Número" type="radio" value="Bien"/></td>
+<td><input name="item_Número" type="radio" value="Mal"/></td>
+<td><textarea name="obs_Número"></textarea></td>
+<td><input name="foto_Número" type="file"/></td>
+</tr>
+<tr>
+<td>210</td>
+<td>Verificar el buen funcionamiento de todos los indicadores del tablero</td>
+<td><input name="item_210" type="radio" value="Bien"/></td>
+<td><input name="item_210" type="radio" value="Mal"/></td>
+<td><textarea name="obs_210"></textarea></td>
+<td><input name="foto_210" type="file"/></td>
+</tr>
+<tr>
+<td>211</td>
+<td>Juego del volante de la dirección</td>
+<td><input name="item_211" type="radio" value="Bien"/></td>
+<td><input name="item_211" type="radio" value="Mal"/></td>
+<td><textarea name="obs_211"></textarea></td>
+<td><input name="foto_211" type="file"/></td>
+</tr>
+<tr>
+<td>212</td>
+<td>Condición de cambios de velocidad</td>
+<td><input name="item_212" type="radio" value="Bien"/></td>
+<td><input name="item_212" type="radio" value="Mal"/></td>
+<td><textarea name="obs_212"></textarea></td>
+<td><input name="foto_212" type="file"/></td>
+</tr>
+<tr>
+<td>213</td>
+<td>Eficiencia de frenos de servicio</td>
+<td><input name="item_213" type="radio" value="Bien"/></td>
+<td><input name="item_213" type="radio" value="Mal"/></td>
+<td><textarea name="obs_213"></textarea></td>
+<td><input name="foto_213" type="file"/></td>
+</tr>
+<tr>
+<td>214</td>
+<td>Funcionamiento el freno de motor, 2 pasos</td>
+<td><input name="item_214" type="radio" value="Bien"/></td>
+<td><input name="item_214" type="radio" value="Mal"/></td>
+<td><textarea name="obs_214"></textarea></td>
+<td><input name="foto_214" type="file"/></td>
+</tr>
+<tr>
+<td>215</td>
+<td>Funcionamiento del retardador, 5 pasos</td>
+<td><input name="item_215" type="radio" value="Bien"/></td>
+<td><input name="item_215" type="radio" value="Mal"/></td>
+<td><textarea name="obs_215"></textarea></td>
+<td><input name="foto_215" type="file"/></td>
+</tr>
+<tr>
+<td>216</td>
+<td>Funcionamiento los frenos ABS</td>
+<td><input name="item_216" type="radio" value="Bien"/></td>
+<td><input name="item_216" type="radio" value="Mal"/></td>
+<td><textarea name="obs_216"></textarea></td>
+<td><input name="foto_216" type="file"/></td>
+</tr>
+<tr>
+<td>217</td>
+<td>Verificar vibraciones al conducir</td>
+<td><input name="item_217" type="radio" value="Bien"/></td>
+<td><input name="item_217" type="radio" value="Mal"/></td>
+<td><textarea name="obs_217"></textarea></td>
+<td><input name="foto_217" type="file"/></td>
+</tr>
+<tr>
+<td>218</td>
+<td>Verificar funcionamiento del sistema LDWS</td>
+<td><input name="item_218" type="radio" value="Bien"/></td>
+<td><input name="item_218" type="radio" value="Mal"/></td>
+<td><textarea name="obs_218"></textarea></td>
+<td><input name="foto_218" type="file"/></td>
+</tr>
+<tr>
+<td>219</td>
+<td>Verificar la estabilidad del vehículo</td>
+<td><input name="item_219" type="radio" value="Bien"/></td>
+<td><input name="item_219" type="radio" value="Mal"/></td>
+<td><textarea name="obs_219"></textarea></td>
+<td><input name="foto_219" type="file"/></td>
+</tr>
+<tr>
+<td>220</td>
+<td>Verificar la respuesta del motor durante la aceleración</td>
+<td><input name="item_220" type="radio" value="Bien"/></td>
+<td><input name="item_220" type="radio" value="Mal"/></td>
+<td><textarea name="obs_220"></textarea></td>
+<td><input name="foto_220" type="file"/></td>
+</tr>
+<tr>
+<td>221</td>
+<td>Verificar ruidos al conducir</td>
+<td><input name="item_221" type="radio" value="Bien"/></td>
+<td><input name="item_221" type="radio" value="Mal"/></td>
+<td><textarea name="obs_221"></textarea></td>
+<td><input name="foto_221" type="file"/></td>
+</tr>
+<tr>
+<td>Número</td>
+<td>Descripción del Trabajo</td>
+<td><input name="item_Número" type="radio" value="Bien"/></td>
+<td><input name="item_Número" type="radio" value="Mal"/></td>
+<td><textarea name="obs_Número"></textarea></td>
+<td><input name="foto_Número" type="file"/></td>
+</tr>
+<tr>
+<td>222</td>
+<td>Limpieza Interna de la Cabina </td>
+<td><input name="item_222" type="radio" value="Bien"/></td>
+<td><input name="item_222" type="radio" value="Mal"/></td>
+<td><textarea name="obs_222"></textarea></td>
+<td><input name="foto_222" type="file"/></td>
+</tr>
+<tr>
+<td>223</td>
+<td>Verificar daños en parabrisas</td>
+<td><input name="item_223" type="radio" value="Bien"/></td>
+<td><input name="item_223" type="radio" value="Mal"/></td>
+<td><textarea name="obs_223"></textarea></td>
+<td><input name="foto_223" type="file"/></td>
+</tr>
+<tr>
+<td>224</td>
+<td>Limpieza Externa de la Cabina y Chasis</td>
+<td><input name="item_224" type="radio" value="Bien"/></td>
+<td><input name="item_224" type="radio" value="Mal"/></td>
+<td><textarea name="obs_224"></textarea></td>
+<td><input name="foto_224" type="file"/></td>
+</tr>
+<tr>
+<td>225</td>
+<td>Fugas de Aceite, Combustible y Refrigerante</td>
+<td><input name="item_225" type="radio" value="Bien"/></td>
+<td><input name="item_225" type="radio" value="Mal"/></td>
+<td><textarea name="obs_225"></textarea></td>
+<td><input name="foto_225" type="file"/></td>
+</tr>
+<tr>
+<td>226</td>
+<td>Fijación de Abrazaderas de Carrocería(si esta equipado)</td>
+<td><input name="item_226" type="radio" value="Bien"/></td>
+<td><input name="item_226" type="radio" value="Mal"/></td>
+<td><textarea name="obs_226"></textarea></td>
+<td><input name="foto_226" type="file"/></td>
+</tr>
+<tr>
+<td>227</td>
+<td>Engrase General</td>
+<td><input name="item_227" type="radio" value="Bien"/></td>
+<td><input name="item_227" type="radio" value="Mal"/></td>
+<td><textarea name="obs_227"></textarea></td>
+<td><input name="foto_227" type="file"/></td>
+</tr>
+<tr>
+<td>228</td>
+<td>Verificar Fugas del depósito de Aire</td>
+<td><input name="item_228" type="radio" value="Bien"/></td>
+<td><input name="item_228" type="radio" value="Mal"/></td>
+<td><textarea name="obs_228"></textarea></td>
+<td><input name="foto_228" type="file"/></td>
+</tr>
+<tr>
+<td>229</td>
+<td>Presión de Aire y Daños en Neumáticos</td>
+<td><input name="item_229" type="radio" value="Bien"/></td>
+<td><input name="item_229" type="radio" value="Mal"/></td>
+<td><textarea name="obs_229"></textarea></td>
+<td><input name="foto_229" type="file"/></td>
+</tr>
+<tr>
+<td>230</td>
+<td>Colocar los documentos del vehículo</td>
+<td><input name="item_230" type="radio" value="Bien"/></td>
+<td><input name="item_230" type="radio" value="Mal"/></td>
+<td><textarea name="obs_230"></textarea></td>
+<td><input name="foto_230" type="file"/></td>
+</tr>
+<tr>
+<td>231</td>
+<td>Colocar el Extintor</td>
+<td><input name="item_231" type="radio" value="Bien"/></td>
+<td><input name="item_231" type="radio" value="Mal"/></td>
+<td><textarea name="obs_231"></textarea></td>
+<td><input name="foto_231" type="file"/></td>
+</tr>
+<tr>
+<td>232</td>
+<td>Colocar gato Hídraulico</td>
+<td><input name="item_232" type="radio" value="Bien"/></td>
+<td><input name="item_232" type="radio" value="Mal"/></td>
+<td><textarea name="obs_232"></textarea></td>
+<td><input name="foto_232" type="file"/></td>
+</tr>
+<tr>
+<td>233</td>
+<td>Colocar Herramientas y accesorios</td>
+<td><input name="item_233" type="radio" value="Bien"/></td>
+<td><input name="item_233" type="radio" value="Mal"/></td>
+<td><textarea name="obs_233"></textarea></td>
+<td><input name="foto_233" type="file"/></td>
+</tr>
+<tr>
+<td>Número</td>
+<td>Descripción del Trabajo</td>
+<td><input name="item_Número" type="radio" value="Bien"/></td>
+<td><input name="item_Número" type="radio" value="Mal"/></td>
+<td><textarea name="obs_Número"></textarea></td>
+<td><input name="foto_Número" type="file"/></td>
+</tr>
+<tr>
+<td>234</td>
+<td>Se encontraron Detalles de Calidad</td>
+<td><input name="item_234" type="radio" value="Bien"/></td>
+<td><input name="item_234" type="radio" value="Mal"/></td>
+<td><textarea name="obs_234"></textarea></td>
+<td><input name="foto_234" type="file"/></td>
+</tr>
+<tr>
+<td>235</td>
+<td>¿Es Necesaria la Garantía?</td>
+<td><input name="item_235" type="radio" value="Bien"/></td>
+<td><input name="item_235" type="radio" value="Mal"/></td>
+<td><textarea name="obs_235"></textarea></td>
+<td><input name="foto_235" type="file"/></td>
+</tr>
+<tr>
+<td>236</td>
+<td>¿Quedo reparada la Unidad?</td>
+<td><input name="item_236" type="radio" value="Bien"/></td>
+<td><input name="item_236" type="radio" value="Mal"/></td>
+<td><textarea name="obs_236"></textarea></td>
+<td><input name="foto_236" type="file"/></td>
+</tr>
+<tr>
+<td>237</td>
+<td>Garantía de Mano de Obra</td>
+<td><input name="item_237" type="radio" value="Bien"/></td>
+<td><input name="item_237" type="radio" value="Mal"/></td>
+<td><textarea name="obs_237"></textarea></td>
+<td><input name="foto_237" type="file"/></td>
+</tr>
+<tr>
+<td>238</td>
+<td>Garantía de Componente</td>
+<td><input name="item_238" type="radio" value="Bien"/></td>
+<td><input name="item_238" type="radio" value="Mal"/></td>
+<td><textarea name="obs_238"></textarea></td>
+<td><input name="foto_238" type="file"/></td>
+</tr>
+<tr>
+<td>239</td>
+<td>Garantía por Traslado</td>
+<td><input name="item_239" type="radio" value="Bien"/></td>
+<td><input name="item_239" type="radio" value="Mal"/></td>
+<td><textarea name="obs_239"></textarea></td>
+<td><input name="foto_239" type="file"/></td>
+</tr>
+<tr>
+<td>240</td>
+<td>Garantía de OEM</td>
+<td><input name="item_240" type="radio" value="Bien"/></td>
+<td><input name="item_240" type="radio" value="Mal"/></td>
+<td><textarea name="obs_240"></textarea></td>
+<td><input name="foto_240" type="file"/></td>
+</tr>
+<tr>
+<td>241</td>
+<td>Garantía de accesorios</td>
+<td><input name="item_241" type="radio" value="Bien"/></td>
+<td><input name="item_241" type="radio" value="Mal"/></td>
+<td><textarea name="obs_241"></textarea></td>
+<td><input name="foto_241" type="file"/></td>
+</tr>
+<tr>
+<td>242</td>
+<td>Faltantes</td>
+<td><input name="item_242" type="radio" value="Bien"/></td>
+<td><input name="item_242" type="radio" value="Mal"/></td>
+<td><textarea name="obs_242"></textarea></td>
+<td><input name="foto_242" type="file"/></td>
+</tr>
+</table>
+<button class="submit-btn" type="submit">Enviar Inspección</button>
+</form>
+</body>
+</html>
